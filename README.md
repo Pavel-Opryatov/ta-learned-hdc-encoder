@@ -10,3 +10,6 @@ Julia 1.13, CPU only. Dependency: BooBSD/Tsetlin.jl (place its src/ as src/). Th
 Research note / first result. Not claimed: superiority over hand design, memory economy. Failure map of 11 variants included.
 ## License
 MIT (code), CC-BY-4.0 (article).
+
+## Archive
+Zenodo: https://doi.org/10.5281/zenodo.25765105 (v0.1, archived record with code, log, failure map and article).
