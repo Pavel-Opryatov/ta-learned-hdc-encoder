@@ -1,0 +1,12 @@
+﻿# TA-learned HDC encoder for Fuzzy-Pattern Tsetlin Machines
+Gradient-free, error-signal-free learning of symbol hypervectors by Tsetlin automata (+/- credit), with freeze schedule. Full experiment log, failure map, and characterization included.
+## Result (holdout next-char, full config)
+random codes 46.37 (n=3) | hand-structured 47.00 (n=3) | TA-learned+freeze20 47.24 (n=3, separated, permutation p=0.05). Characterization: code similarity vs bigram co-occurrence -0.3694 (learned) vs -0.0206 (random) = confusion-aware discriminative separation.
+## Read
+ARTICLE.md (full note, Russian), LAB_NOTE.md (lab notebook), results.md (raw log), README_ENCODER.md (mechanism & files).
+## Reproduce
+Julia 1.13, CPU only. Dependency: BooBSD/Tsetlin.jl (place its src/ as src/). Then: julia -O3 -t auto examples/TEXT/train_freeze.jl ; julia -O3 -t auto eval_text.jl ; julia -O3 characterize_full.jl
+## Status
+Research note / first result. Not claimed: superiority over hand design, memory economy. Failure map of 11 variants included.
+## License
+MIT (code), CC-BY-4.0 (article).
