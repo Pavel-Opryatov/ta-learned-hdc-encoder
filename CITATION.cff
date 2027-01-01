@@ -3,12 +3,17 @@ message: If you use this work, please cite it.
 title: TA-learned HDC encoder for Fuzzy-Pattern Tsetlin Machines
 type: software
 authors:
-  - family-names: <Pavel Opryatov>
-    given-names: <Pavel Opryatov>
-version: 0.1.0
-date-released: 2026-12-28
+  - family-names: Opryatov
+    given-names: Pavel
+version: 0.2.0
+date-released: "2027-01-02"
 license: MIT
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25765105
 repository-code: https://github.com/Pavel-Opryatov/ta-learned-hdc-encoder
+keywords:
+  - Tsetlin machine
+  - hyperdimensional computing
+  - gradient-free learning
+  - learnable representations
